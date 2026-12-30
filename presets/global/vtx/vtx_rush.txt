@@ -34,9 +34,9 @@ set vtx_power = 4
 #$ OPTION BEGIN (UNCHECKED): Rush Tank Solo 1600mW (SA 2.1)
 #$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
 # power_level
-vtxtable powerlevels 4
-vtxtable powervalues 14 26 29 32
-vtxtable powerlabels 25 400 800 1K6
+vtxtable powerlevels 5
+vtxtable powervalues 14 26 29 30 32
+vtxtable powerlabels 25 400 800 1K0 1K6
 
 # vtx setting
 set vtx_power = 4
