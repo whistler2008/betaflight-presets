@@ -68,7 +68,7 @@ set vtx_power = 4
 #$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
 # power_level
 vtxtable powerlevels 4
-vtxtable powervalues 14 20 27 36
+vtxtable powervalues 14 20 27 29
 vtxtable powerlabels 25 100 500 800
 
 # vtx setting
@@ -79,7 +79,7 @@ set vtx_power = 4
 #$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
 # power_level
 vtxtable powerlevels 4
-vtxtable powervalues 14 20 26 36
+vtxtable powervalues 14 20 26 30
 vtxtable powerlabels 25 100 400 1K
 
 # vtx setting
@@ -90,7 +90,7 @@ set vtx_power = 4
 #$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
 # power_level
 vtxtable powerlevels 4
-vtxtable powervalues 14 20 26 36
+vtxtable powervalues 14 20 26 27
 vtxtable powerlabels 25 100 400 500
 
 # vtx setting
