@@ -86,7 +86,18 @@ vtxtable powerlabels 25 200 400 600
 set vtx_power = 4
 #$ OPTION END
 
-#$ OPTION BEGIN (UNCHECKED): iFlight BLITZ 1.6mW (IRC)
+#$ OPTION BEGIN (UNCHECKED): iFlight Force Long Range 1W (IRC)
+#$ INCLUDE: presets/global/vtx/vtx_default_irc_abefr.txt
+# power_level
+vtxtable powerlevels 5
+vtxtable powervalues 25 100 200 400 600
+vtxtable powerlabels 25 200 400 800 1K0
+
+# vtx setting
+set vtx_power = 4
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): iFlight BLITZ 1.6W (IRC)
 #$ INCLUDE: presets/global/vtx/vtx_default_irc_abefr.txt
 # power_level
 vtxtable powerlevels 4
@@ -97,7 +108,7 @@ vtxtable powerlabels 25 400 800 1600
 set vtx_power = 4
 #$ OPTION END
 
-#$ OPTION BEGIN (UNCHECKED): iFlight BLITZ Whoop 1.6mW (IRC)
+#$ OPTION BEGIN (UNCHECKED): iFlight BLITZ Whoop 1.6W (IRC)
 #$ INCLUDE: presets/global/vtx/vtx_default_irc_abefr.txt
 # power_level
 vtxtable powerlevels 4

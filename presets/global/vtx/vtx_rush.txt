@@ -9,12 +9,12 @@
 
 #$ OPTION_GROUP BEGIN: Series
 
-#$ OPTION BEGIN (UNCHECKED): Rush Tank II 800mW (SA 2.1)
+#$ OPTION BEGIN (UNCHECKED): Rush Tiny Tank 350mW (SA 2.1)
 #$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
 # power_level
 vtxtable powerlevels 4
-vtxtable powervalues 14 23 27 29
-vtxtable powerlabels 25 200 500 800
+vtxtable powervalues 14 20 23 25
+vtxtable powerlabels 25 100 200 350
 
 # vtx setting
 set vtx_power = 4
@@ -31,23 +31,23 @@ vtxtable powerlabels 25 50 200 500
 set vtx_power = 4
 #$ OPTION END
 
-#$ OPTION BEGIN (UNCHECKED): Rush Tank Solo 1600mW (SA 2.1)
+#$ OPTION BEGIN (UNCHECKED): Rush Tank Race II 500mW (SA 2.1)
 #$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
 # power_level
-vtxtable powerlevels 5
-vtxtable powervalues 14 26 29 30 32
-vtxtable powerlabels 25 400 800 1K0 1K6
+vtxtable powerlevels 4
+vtxtable powervalues 14 20 23 27
+vtxtable powerlabels 25 100 200 500
 
 # vtx setting
 set vtx_power = 4
 #$ OPTION END
 
-#$ OPTION BEGIN (UNCHECKED): Rush Tiny Tank 350mW (SA 2.1)
+#$ OPTION BEGIN (UNCHECKED): Rush Tank II 800mW (SA 2.1)
 #$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
 # power_level
 vtxtable powerlevels 4
-vtxtable powervalues 14 20 23 25
-vtxtable powerlabels 25 100 200 350
+vtxtable powervalues 14 23 27 29
+vtxtable powerlabels 25 200 500 800
 
 # vtx setting
 set vtx_power = 4
@@ -70,6 +70,28 @@ set vtx_power = 4
 vtxtable powerlevels 4
 vtxtable powervalues 14 23 27 29
 vtxtable powerlabels 25 200 500 800
+
+# vtx setting
+set vtx_power = 4
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): Rush Tank III Ultimate 1000mW (SA 2.1)
+#$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
+# power_level
+vtxtable powerlevels 4
+vtxtable powervalues 14 23 27 30
+vtxtable powerlabels 25 200 500 1K0
+
+# vtx setting
+set vtx_power = 4
+#$ OPTION END
+
+#$ OPTION BEGIN (UNCHECKED): Rush Tank Solo 1600mW (SA 2.1)
+#$ INCLUDE: presets/global/vtx/vtx_default_tbs.txt
+# power_level
+vtxtable powerlevels 5
+vtxtable powervalues 14 26 29 30 32
+vtxtable powerlabels 25 400 800 1K0 1K6
 
 # vtx setting
 set vtx_power = 4
